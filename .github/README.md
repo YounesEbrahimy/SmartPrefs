@@ -1,4 +1,12 @@
 # SmartPrefs
+<div align=center>
+
+![Unity Tests](https://github.com/YounesEbrahimy/SmartPrefs/actions/workflows/test.yml/badge.svg)
+[![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](https://opensource.org/licenses/MIT)
+[![Releases](https://img.shields.io/github/release/younesebrahimy/smartprefs.svg)](https://github.com/YounesEbrahimy/SmartPrefs/releases)
+[![Unity](https://img.shields.io/badge/Unity-6000.3+-yellow.svg)](https://unity3d.com/pt/get-unity/download/archive)
+
+</div>
 
 A lightweight, strict static wrapper around Unity's `PlayerPrefs`, backed by [Newtonsoft.Json](https://docs.unity3d.com/Packages/com.unity.nuget.newtonsoft-json@latest) and AES-256 + HMAC-SHA256 encryption.
 
