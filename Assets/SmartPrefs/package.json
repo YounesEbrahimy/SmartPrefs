@@ -1,6 +1,6 @@
 {
   "name": "com.younesebrahimy.smartprefs",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "displayName": "SmartPrefs",
   "description": "Lightweight preferences library for Unity.",
   "unity": "6000.3",
@@ -14,7 +14,9 @@
   "author": {
     "name": "Younes Ebrahimy"
   },
-  "dependencies": {},
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.2"
+  },
   "documentationUrl": "https://github.com/YounesEbrahimy/SmartPrefs",
   "changelogUrl": "https://github.com/YounesEbrahimy/SmartPrefs/releases",
   "licensesUrl": "https://github.com/YounesEbrahimy/SmartPrefs/blob/main/LICENSE"
