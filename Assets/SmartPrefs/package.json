@@ -1,0 +1,21 @@
+{
+  "name": "com.younesebrahimy.smartprefs",
+  "version": "0.1.0",
+  "displayName": "SmartPrefs",
+  "description": "Lightweight preferences library for Unity.",
+  "unity": "6000.3",
+  "keywords": [
+    "PlayerPrefs",
+    "Preferences",
+    "Storage",
+    "Serialization"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Younes Ebrahimy"
+  },
+  "dependencies": {},
+  "documentationUrl": "https://github.com/YounesEbrahimy/SmartPrefs",
+  "changelogUrl": "https://github.com/YounesEbrahimy/SmartPrefs/releases",
+  "licensesUrl": "https://github.com/YounesEbrahimy/SmartPrefs/blob/main/LICENSE"
+}
